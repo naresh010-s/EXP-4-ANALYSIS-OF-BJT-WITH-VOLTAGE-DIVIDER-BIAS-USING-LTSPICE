@@ -11,7 +11,8 @@ Simulate and run the program and observe the output.
 OBSERVATION:
 After simulating the voltage-divider biased BJT circuit in LTspice, record the DC operating-point values obtained from the simulation. Enter the actual values displayed by LTspice.
 S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
-1								
+1					<img width="1298" height="387" alt="ED EXP 4 cir" src="https://github.com/user-attachments/assets/a8815387-d2ee-4060-badb-149397172461" />
+			
 2								
 3								
 4								
@@ -24,6 +25,7 @@ S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
 
 
 Simulation Results :
+<img width="1292" height="522" alt="ED EXP 4 sim" src="https://github.com/user-attachments/assets/1055866b-0926-4303-82e2-bfd4a3d8f428" />
 
 
 
