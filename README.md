@@ -11,9 +11,10 @@ Simulate and run the program and observe the output.
 OBSERVATION:
 After simulating the voltage-divider biased BJT circuit in LTspice, record the DC operating-point values obtained from the simulation. Enter the actual values displayed by LTspice.
 S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
-1					<img width="1298" height="387" alt="ED EXP 4 cir" src="https://github.com/user-attachments/assets/a8815387-d2ee-4060-badb-149397172461" />
+1					
 			
-2								
+2						<img width="923" height="463" alt="WhatsApp Image 2026-11-30 at 21 24 21" src="https://github.com/user-attachments/assets/016a2d03-60a6-4010-9da0-5325336ffde0" />
+		
 3								
 4								
 5								
@@ -25,7 +26,10 @@ S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
 
 
 Simulation Results :
-<img width="1292" height="522" alt="ED EXP 4 sim" src="https://github.com/user-attachments/assets/1055866b-0926-4303-82e2-bfd4a3d8f428" />
+<img width="927" height="185" alt="image" src="https://github.com/user-attachments/assets/3b823fe2-1ee7-464f-aba6-f503a2f4809f" />
+<img width="922" height="172" alt="image" src="https://github.com/user-attachments/assets/3f7bc022-0baa-4b15-9eb0-731d13bf43ad" />
+<img width="930" height="180" alt="image" src="https://github.com/user-attachments/assets/2022ba95-ee25-4e5f-93fe-cacb2d1d2ac1" />
+<img width="925" height="177" alt="image" src="https://github.com/user-attachments/assets/f9dbe783-7bb0-43dd-8d39-02ae63a4db52" />
 
 
 
